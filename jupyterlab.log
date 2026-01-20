@@ -1,0 +1,525 @@
+[I 2026-01-19 17:16:34.512 ServerApp] jupyter_lsp | extension was successfully linked.
+[I 2026-01-19 17:16:34.514 ServerApp] jupyter_server_terminals | extension was successfully linked.
+[I 2026-01-19 17:16:34.515 ServerApp] jupyterlab | extension was successfully linked.
+[I 2026-01-19 17:16:34.515 ServerApp] jupyterlab_nvdashboard | extension was successfully linked.
+[I 2026-01-19 17:16:34.515 ServerApp] jupyterlab_nvidia_nsight | extension was successfully linked.
+[I 2026-01-19 17:16:34.622 ServerApp] notebook_shim | extension was successfully linked.
+[I 2026-01-19 17:16:34.627 ServerApp] notebook_shim | extension was successfully loaded.
+[I 2026-01-19 17:16:34.628 ServerApp] jupyter_lsp | extension was successfully loaded.
+[I 2026-01-19 17:16:34.628 ServerApp] jupyter_server_terminals | extension was successfully loaded.
+[I 2026-01-19 17:16:34.629 LabApp] JupyterLab extension loaded from /home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyterlab
+[I 2026-01-19 17:16:34.629 LabApp] JupyterLab application directory is /home/aispark/Project/speech_recognition/.venv/share/jupyter/lab
+[I 2026-01-19 17:16:34.629 LabApp] Extension Manager is 'pypi'.
+[I 2026-01-19 17:16:34.651 ServerApp] jupyterlab | extension was successfully loaded.
+[I 2026-01-19 17:16:34.651 ServerApp] Registered jupyterlab_nvdashboard server extension
+[I 2026-01-19 17:16:34.651 ServerApp] jupyterlab_nvdashboard | extension was successfully loaded.
+[I 2026-01-19 17:16:34.651 ServerApp] Registered jupyterlab_nvidia_nsight server extension
+[I 2026-01-19 17:16:34.651 ServerApp] jupyterlab_nvidia_nsight | extension was successfully loaded.
+[I 2026-01-19 17:16:34.651 ServerApp] Serving notebooks from local directory: /home/aispark/Project/speech_recognition
+[I 2026-01-19 17:16:34.651 ServerApp] Jupyter Server 2.17.0 is running at:
+[I 2026-01-19 17:16:34.651 ServerApp] http://localhost:11002/lab?token=59eb95d0ba08ea42ebf2351e135496a83ce42c9000348f4f
+[I 2026-01-19 17:16:34.651 ServerApp]     http://127.0.0.1:11002/lab?token=59eb95d0ba08ea42ebf2351e135496a83ce42c9000348f4f
+[I 2026-01-19 17:16:34.651 ServerApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[C 2026-01-19 17:16:34.652 ServerApp] 
+    
+    To access the server, open this file in a browser:
+        file:///home/aispark/.local/share/jupyter/runtime/jpserver-750270-open.html
+    Or copy and paste one of these URLs:
+        http://localhost:11002/lab?token=59eb95d0ba08ea42ebf2351e135496a83ce42c9000348f4f
+        http://127.0.0.1:11002/lab?token=59eb95d0ba08ea42ebf2351e135496a83ce42c9000348f4f
+[I 2026-01-19 17:16:34.666 ServerApp] Skipped non-installed server(s): basedpyright, bash-language-server, dockerfile-language-server-nodejs, javascript-typescript-langserver, jedi-language-server, julia-language-server, pyrefly, pyright, python-language-server, python-lsp-server, r-languageserver, sql-language-server, texlab, typescript-language-server, unified-language-server, vscode-css-languageserver-bin, vscode-html-languageserver-bin, vscode-json-languageserver-bin, yaml-language-server
+[I 2026-01-19 17:16:38.715 ServerApp] 302 GET /?token=[secret] (@127.0.0.1) 0.19ms
+[W 2026-01-19 17:16:39.878 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2026-01-19 17:16:46.934 ServerApp] New terminal with automatic name: 1
+[W 2026-01-19 17:16:46.949 ServerApp] The websocket_ping_timeout (90000) cannot be longer than the websocket_ping_interval (30000).
+    Setting websocket_ping_timeout=30000
+[I 2026-01-19 17:20:43.093 ServerApp] Creating new notebook in 
+[I 2026-01-19 17:20:43.299 ServerApp] Kernel started: ee088209-bf43-48c1-a945-5ba00f0ac50e
+[I 2026-01-19 17:20:43.659 ServerApp] Adapting from protocol version 5.3 (kernel ee088209-bf43-48c1-a945-5ba00f0ac50e) to 5.4 (client).
+[I 2026-01-19 17:20:43.659 ServerApp] Adapting from protocol version 5.3 (kernel ee088209-bf43-48c1-a945-5ba00f0ac50e) to 5.4 (client).
+[I 2026-01-19 17:20:43.659 ServerApp] Connecting to kernel ee088209-bf43-48c1-a945-5ba00f0ac50e.
+[I 2026-01-19 17:20:43.660 ServerApp] Connecting to kernel ee088209-bf43-48c1-a945-5ba00f0ac50e.
+[I 2026-01-19 17:20:43.686 ServerApp] Adapting from protocol version 5.3 (kernel ee088209-bf43-48c1-a945-5ba00f0ac50e) to 5.4 (client).
+[I 2026-01-19 17:20:43.686 ServerApp] Connecting to kernel ee088209-bf43-48c1-a945-5ba00f0ac50e.
+[I 2026-01-19 17:22:43.389 ServerApp] Saving file at /Untitled.ipynb
+[I 2026-01-19 17:25:25.169 ServerApp] Starting buffering for ee088209-bf43-48c1-a945-5ba00f0ac50e:a8f0a291-7543-4e7f-b251-fa40f7371825
+[I 2026-01-19 17:25:26.781 ServerApp] Adapting from protocol version 5.3 (kernel ee088209-bf43-48c1-a945-5ba00f0ac50e) to 5.4 (client).
+[I 2026-01-19 17:25:26.782 ServerApp] Connecting to kernel ee088209-bf43-48c1-a945-5ba00f0ac50e.
+[I 2026-01-19 17:25:26.840 ServerApp] Starting buffering for ee088209-bf43-48c1-a945-5ba00f0ac50e:da76ae16-62fd-4aa5-b478-a5c8260bd9e5
+[W 2026-01-19 17:25:26.993 LabApp] Could not determine jupyterlab build status without nodejs
+[W 2026-01-19 17:25:49.457 ServerApp] Notebook Speech+Recognition+with+Python.ipynb is not trusted
+[I 2026-01-19 17:25:49.671 ServerApp] Kernel started: 6c5cf24a-f859-4ce8-90da-5d48ac664781
+[I 2026-01-19 17:25:49.867 ServerApp] Adapting from protocol version 5.3 (kernel 6c5cf24a-f859-4ce8-90da-5d48ac664781) to 5.4 (client).
+[I 2026-01-19 17:25:49.868 ServerApp] Connecting to kernel 6c5cf24a-f859-4ce8-90da-5d48ac664781.
+[I 2026-01-19 17:26:23.440 ServerApp] Creating new file in 
+[W 2026-01-19 17:26:28.560 ServerApp] 400 PATCH /api/contents/untitled.txt?1768843589372 (127.0.0.1): Cannot rename file or directory '/untitled.txt'
+[W 2026-01-19 17:26:28.560 ServerApp] wrote error: "Cannot rename file or directory '/untitled.txt'"
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/tornado/web.py", line 1859, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/auth/decorator.py", line 73, in inner
+        return await out
+               ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 204, in patch
+        raise web.HTTPError(400, f"Cannot rename file or directory {path!r}")
+    tornado.web.HTTPError: HTTP 400: Bad Request (Cannot rename file or directory '/untitled.txt')
+[W 2026-01-19 17:26:28.561 ServerApp] 400 PATCH /api/contents/untitled.txt?1768843589372 (c59dbc8dee3745109c9a330e5964135e@127.0.0.1) 2.14ms referer=http://localhost:11002/lab/tree/Speech%2BRecognition%2Bwith%2BPython.ipynb
+[W 2026-01-19 17:26:32.558 ServerApp] delete /untitled.txt
+[I 2026-01-19 17:26:37.446 ServerApp] New terminal with automatic name: 2
+[I 2026-01-19 17:27:49.586 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-19 17:29:49.676 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-19 17:31:50.036 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-19 17:41:54.051 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-19 17:47:04.932 ServerApp] Kernel interrupted: 6c5cf24a-f859-4ce8-90da-5d48ac664781
+[I 2026-01-19 17:47:55.672 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[W 2026-01-19 17:57:07.483 TerminalsExtensionApp] WebSocket ping timeout after 119977 ms.
+[W 2026-01-19 17:57:19.870 ServerApp] WebSocket ping timeout after 119979 ms.
+[I 2026-01-19 17:57:24.872 ServerApp] Starting buffering for 6c5cf24a-f859-4ce8-90da-5d48ac664781:7229522f-26e8-4447-a925-e346ff6bb2c7
+[I 2026-01-19 18:02:11.593 ServerApp] Adapting from protocol version 5.3 (kernel 6c5cf24a-f859-4ce8-90da-5d48ac664781) to 5.4 (client).
+[I 2026-01-19 18:02:11.597 ServerApp] Connecting to kernel 6c5cf24a-f859-4ce8-90da-5d48ac664781.
+[I 2026-01-19 18:02:11.597 ServerApp] Restoring connection for 6c5cf24a-f859-4ce8-90da-5d48ac664781:7229522f-26e8-4447-a925-e346ff6bb2c7
+[W 2026-01-19 18:06:41.128 ServerApp] 404 GET /api/contents/.venv/lib/python3.12/site-packages/speech_recognition/recognizers/google.py?content=0&hash=0&1768846002049 (c59dbc8dee3745109c9a330e5964135e@127.0.0.1) 0.76ms referer=http://localhost:11002/lab/tree/Speech%2BRecognition%2Bwith%2BPython.ipynb
+[I 2026-01-19 18:06:41.128 ServerApp] Refusing to serve hidden file or directory '/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/speech_recognition/recognizers/google.py', via 404 Error
+[E 2026-01-19 18:06:41.128 ServerApp] Uncaught exception GET /api/contents/.venv/lib/python3.12/site-packages/speech_recognition/recognizers/google.py?content=0&hash=0&1768846002049 (127.0.0.1)
+    HTTPServerRequest(protocol='http', host='localhost:11002', method='GET', uri='/api/contents/.venv/lib/python3.12/site-packages/speech_recognition/recognizers/google.py?content=0&hash=0&1768846002049', version='HTTP/1.1', remote_ip='127.0.0.1')
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 156, in get
+        model = await ensure_async(
+                ^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_core/utils/__init__.py", line 214, in ensure_async
+        result = await obj
+                 ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 928, in get
+        model = await self._file_model(
+                ^^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 829, in _file_model
+        model = self._base_model(path)
+                ^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 237, in _base_model
+        raise web.HTTPError(404, four_o_four)
+    tornado.web.HTTPError: HTTP 404: Not Found (file or directory does not exist: '.venv/lib/python3.12/site-packages/speech_recognition/recognizers/google.py')
+    
+    During handling of the above exception, another exception occurred:
+    
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/tornado/web.py", line 1859, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/auth/decorator.py", line 73, in inner
+        return await out
+               ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 182, in get
+        await self._finish_error(
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 114, in _finish_error
+        self.write(message)
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/tornado/web.py", line 974, in write
+        raise RuntimeError("Cannot write() after finish()")
+    RuntimeError: Cannot write() after finish()
+[W 2026-01-19 18:06:41.133 ServerApp] 404 GET /api/contents/.venv/lib/python3.12/site-packages/speech_recognition/recognizers/google.py?content=0&hash=0&1768846002049 (c59dbc8dee3745109c9a330e5964135e@127.0.0.1) 0.67ms referer=http://localhost:11002/lab/tree/Speech%2BRecognition%2Bwith%2BPython.ipynb
+[I 2026-01-19 18:06:41.133 ServerApp] Refusing to serve hidden file or directory '/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/speech_recognition/recognizers/google.py', via 404 Error
+[E 2026-01-19 18:06:41.133 ServerApp] Uncaught exception GET /api/contents/.venv/lib/python3.12/site-packages/speech_recognition/recognizers/google.py?content=0&hash=0&1768846002049 (127.0.0.1)
+    HTTPServerRequest(protocol='http', host='localhost:11002', method='GET', uri='/api/contents/.venv/lib/python3.12/site-packages/speech_recognition/recognizers/google.py?content=0&hash=0&1768846002049', version='HTTP/1.1', remote_ip='127.0.0.1')
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 156, in get
+        model = await ensure_async(
+                ^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_core/utils/__init__.py", line 214, in ensure_async
+        result = await obj
+                 ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 928, in get
+        model = await self._file_model(
+                ^^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 829, in _file_model
+        model = self._base_model(path)
+                ^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 237, in _base_model
+        raise web.HTTPError(404, four_o_four)
+    tornado.web.HTTPError: HTTP 404: Not Found (file or directory does not exist: '.venv/lib/python3.12/site-packages/speech_recognition/recognizers/google.py')
+    
+    During handling of the above exception, another exception occurred:
+    
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/tornado/web.py", line 1859, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/auth/decorator.py", line 73, in inner
+        return await out
+               ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 182, in get
+        await self._finish_error(
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 114, in _finish_error
+        self.write(message)
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/tornado/web.py", line 974, in write
+        raise RuntimeError("Cannot write() after finish()")
+    RuntimeError: Cannot write() after finish()
+[W 2026-01-19 18:06:41.134 ServerApp] 404 GET /api/contents/.venv/lib/python3.12/site-packages/speech_recognition/recognizers/google.py?content=0&hash=0&1768846002049 (c59dbc8dee3745109c9a330e5964135e@127.0.0.1) 0.77ms referer=http://localhost:11002/lab/tree/Speech%2BRecognition%2Bwith%2BPython.ipynb
+[I 2026-01-19 18:06:41.135 ServerApp] Refusing to serve hidden file or directory '/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/speech_recognition/recognizers/google.py', via 404 Error
+[E 2026-01-19 18:06:41.135 ServerApp] Uncaught exception GET /api/contents/.venv/lib/python3.12/site-packages/speech_recognition/recognizers/google.py?content=0&hash=0&1768846002049 (127.0.0.1)
+    HTTPServerRequest(protocol='http', host='localhost:11002', method='GET', uri='/api/contents/.venv/lib/python3.12/site-packages/speech_recognition/recognizers/google.py?content=0&hash=0&1768846002049', version='HTTP/1.1', remote_ip='127.0.0.1')
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 156, in get
+        model = await ensure_async(
+                ^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_core/utils/__init__.py", line 214, in ensure_async
+        result = await obj
+                 ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 928, in get
+        model = await self._file_model(
+                ^^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 829, in _file_model
+        model = self._base_model(path)
+                ^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 237, in _base_model
+        raise web.HTTPError(404, four_o_four)
+    tornado.web.HTTPError: HTTP 404: Not Found (file or directory does not exist: '.venv/lib/python3.12/site-packages/speech_recognition/recognizers/google.py')
+    
+    During handling of the above exception, another exception occurred:
+    
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/tornado/web.py", line 1859, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/auth/decorator.py", line 73, in inner
+        return await out
+               ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 182, in get
+        await self._finish_error(
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 114, in _finish_error
+        self.write(message)
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/tornado/web.py", line 974, in write
+        raise RuntimeError("Cannot write() after finish()")
+    RuntimeError: Cannot write() after finish()
+[W 2026-01-19 18:06:41.136 ServerApp] 404 GET /api/contents/.venv/lib/python3.12/site-packages/speech_recognition/audio.py?content=0&hash=0&1768846002050 (c59dbc8dee3745109c9a330e5964135e@127.0.0.1) 1.83ms referer=http://localhost:11002/lab/tree/Speech%2BRecognition%2Bwith%2BPython.ipynb
+[I 2026-01-19 18:06:41.136 ServerApp] Refusing to serve hidden file or directory '/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/speech_recognition/audio.py', via 404 Error
+[E 2026-01-19 18:06:41.136 ServerApp] Uncaught exception GET /api/contents/.venv/lib/python3.12/site-packages/speech_recognition/audio.py?content=0&hash=0&1768846002050 (127.0.0.1)
+    HTTPServerRequest(protocol='http', host='localhost:11002', method='GET', uri='/api/contents/.venv/lib/python3.12/site-packages/speech_recognition/audio.py?content=0&hash=0&1768846002050', version='HTTP/1.1', remote_ip='127.0.0.1')
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 156, in get
+        model = await ensure_async(
+                ^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_core/utils/__init__.py", line 214, in ensure_async
+        result = await obj
+                 ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 928, in get
+        model = await self._file_model(
+                ^^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 829, in _file_model
+        model = self._base_model(path)
+                ^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 237, in _base_model
+        raise web.HTTPError(404, four_o_four)
+    tornado.web.HTTPError: HTTP 404: Not Found (file or directory does not exist: '.venv/lib/python3.12/site-packages/speech_recognition/audio.py')
+    
+    During handling of the above exception, another exception occurred:
+    
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/tornado/web.py", line 1859, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/auth/decorator.py", line 73, in inner
+        return await out
+               ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 182, in get
+        await self._finish_error(
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 114, in _finish_error
+        self.write(message)
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/tornado/web.py", line 974, in write
+        raise RuntimeError("Cannot write() after finish()")
+    RuntimeError: Cannot write() after finish()
+[W 2026-01-19 18:06:41.137 ServerApp] 404 GET /api/contents/.venv/lib/python3.12/site-packages/speech_recognition/audio.py?content=0&hash=0&1768846002050 (c59dbc8dee3745109c9a330e5964135e@127.0.0.1) 0.62ms referer=http://localhost:11002/lab/tree/Speech%2BRecognition%2Bwith%2BPython.ipynb
+[I 2026-01-19 18:06:41.137 ServerApp] Refusing to serve hidden file or directory '/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/speech_recognition/audio.py', via 404 Error
+[E 2026-01-19 18:06:41.137 ServerApp] Uncaught exception GET /api/contents/.venv/lib/python3.12/site-packages/speech_recognition/audio.py?content=0&hash=0&1768846002050 (127.0.0.1)
+    HTTPServerRequest(protocol='http', host='localhost:11002', method='GET', uri='/api/contents/.venv/lib/python3.12/site-packages/speech_recognition/audio.py?content=0&hash=0&1768846002050', version='HTTP/1.1', remote_ip='127.0.0.1')
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 156, in get
+        model = await ensure_async(
+                ^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_core/utils/__init__.py", line 214, in ensure_async
+        result = await obj
+                 ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 928, in get
+        model = await self._file_model(
+                ^^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 829, in _file_model
+        model = self._base_model(path)
+                ^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 237, in _base_model
+        raise web.HTTPError(404, four_o_four)
+    tornado.web.HTTPError: HTTP 404: Not Found (file or directory does not exist: '.venv/lib/python3.12/site-packages/speech_recognition/audio.py')
+    
+    During handling of the above exception, another exception occurred:
+    
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/tornado/web.py", line 1859, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/auth/decorator.py", line 73, in inner
+        return await out
+               ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 182, in get
+        await self._finish_error(
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 114, in _finish_error
+        self.write(message)
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/tornado/web.py", line 974, in write
+        raise RuntimeError("Cannot write() after finish()")
+    RuntimeError: Cannot write() after finish()
+[I 2026-01-19 18:07:29.226 ServerApp] New terminal with automatic name: 3
+[I 2026-01-19 18:08:12.515 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[W 2026-01-19 19:22:59.248 TerminalsExtensionApp] WebSocket ping timeout after 119979 ms.
+[W 2026-01-19 19:23:11.597 ServerApp] WebSocket ping timeout after 119978 ms.
+[W 2026-01-19 19:23:11.621 TerminalsExtensionApp] WebSocket ping timeout after 119994 ms.
+[I 2026-01-19 19:23:16.597 ServerApp] Starting buffering for 6c5cf24a-f859-4ce8-90da-5d48ac664781:7229522f-26e8-4447-a925-e346ff6bb2c7
+[I 2026-01-19 19:41:16.102 ServerApp] Adapting from protocol version 5.3 (kernel 6c5cf24a-f859-4ce8-90da-5d48ac664781) to 5.4 (client).
+[I 2026-01-19 19:41:16.103 ServerApp] Connecting to kernel 6c5cf24a-f859-4ce8-90da-5d48ac664781.
+[I 2026-01-19 19:41:16.103 ServerApp] Restoring connection for 6c5cf24a-f859-4ce8-90da-5d48ac664781:7229522f-26e8-4447-a925-e346ff6bb2c7
+[W 2026-01-19 19:53:46.021 TerminalsExtensionApp] WebSocket ping timeout after 119982 ms.
+[W 2026-01-19 19:53:46.078 TerminalsExtensionApp] WebSocket ping timeout after 119997 ms.
+[W 2026-01-19 19:53:46.104 ServerApp] WebSocket ping timeout after 119997 ms.
+[I 2026-01-19 19:53:51.106 ServerApp] Starting buffering for 6c5cf24a-f859-4ce8-90da-5d48ac664781:7229522f-26e8-4447-a925-e346ff6bb2c7
+[I 2026-01-19 20:00:58.438 ServerApp] Adapting from protocol version 5.3 (kernel 6c5cf24a-f859-4ce8-90da-5d48ac664781) to 5.4 (client).
+[I 2026-01-19 20:00:58.438 ServerApp] Connecting to kernel 6c5cf24a-f859-4ce8-90da-5d48ac664781.
+[I 2026-01-19 20:00:58.438 ServerApp] Restoring connection for 6c5cf24a-f859-4ce8-90da-5d48ac664781:7229522f-26e8-4447-a925-e346ff6bb2c7
+[I 2026-01-19 20:18:22.669 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-19 20:22:24.394 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-19 20:39:19.251 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-19 20:39:21.279 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-19 20:42:50.451 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-19 20:43:49.579 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[W 2026-01-19 20:43:49.756 ServerApp] /home/aispark/Project/speech_recognition/.~Speech+Recognition+with+Python.ipynb doesn't exist
+[W 2026-01-19 20:52:28.440 ServerApp] WebSocket ping timeout after 119982 ms.
+[W 2026-01-19 20:52:28.457 TerminalsExtensionApp] WebSocket ping timeout after 119996 ms.
+[W 2026-01-19 20:52:28.512 TerminalsExtensionApp] WebSocket ping timeout after 119996 ms.
+[I 2026-01-19 20:52:33.442 ServerApp] Starting buffering for 6c5cf24a-f859-4ce8-90da-5d48ac664781:7229522f-26e8-4447-a925-e346ff6bb2c7
+[I 2026-01-19 21:14:59.951 ServerApp] Adapting from protocol version 5.3 (kernel 6c5cf24a-f859-4ce8-90da-5d48ac664781) to 5.4 (client).
+[I 2026-01-19 21:14:59.952 ServerApp] Connecting to kernel 6c5cf24a-f859-4ce8-90da-5d48ac664781.
+[I 2026-01-19 21:14:59.952 ServerApp] Restoring connection for 6c5cf24a-f859-4ce8-90da-5d48ac664781:7229522f-26e8-4447-a925-e346ff6bb2c7
+[W 2026-01-19 21:27:59.886 TerminalsExtensionApp] WebSocket ping timeout after 119980 ms.
+[W 2026-01-19 21:27:59.908 TerminalsExtensionApp] WebSocket ping timeout after 119994 ms.
+[W 2026-01-19 21:27:59.953 ServerApp] WebSocket ping timeout after 119994 ms.
+[I 2026-01-19 21:28:04.954 ServerApp] Starting buffering for 6c5cf24a-f859-4ce8-90da-5d48ac664781:7229522f-26e8-4447-a925-e346ff6bb2c7
+[I 2026-01-19 22:09:26.665 ServerApp] Adapting from protocol version 5.3 (kernel 6c5cf24a-f859-4ce8-90da-5d48ac664781) to 5.4 (client).
+[I 2026-01-19 22:09:26.666 ServerApp] Connecting to kernel 6c5cf24a-f859-4ce8-90da-5d48ac664781.
+[I 2026-01-19 22:09:26.666 ServerApp] Restoring connection for 6c5cf24a-f859-4ce8-90da-5d48ac664781:7229522f-26e8-4447-a925-e346ff6bb2c7
+[W 2026-01-19 22:22:56.668 ServerApp] WebSocket ping timeout after 119999 ms.
+[W 2026-01-19 22:22:56.687 TerminalsExtensionApp] WebSocket ping timeout after 119996 ms.
+[W 2026-01-19 22:22:56.772 TerminalsExtensionApp] WebSocket ping timeout after 119995 ms.
+[I 2026-01-19 22:23:01.669 ServerApp] Starting buffering for 6c5cf24a-f859-4ce8-90da-5d48ac664781:7229522f-26e8-4447-a925-e346ff6bb2c7
+[I 2026-01-20 01:33:01.216 ServerApp] Adapting from protocol version 5.3 (kernel 6c5cf24a-f859-4ce8-90da-5d48ac664781) to 5.4 (client).
+[I 2026-01-20 01:33:01.217 ServerApp] Connecting to kernel 6c5cf24a-f859-4ce8-90da-5d48ac664781.
+[I 2026-01-20 01:33:01.217 ServerApp] Restoring connection for 6c5cf24a-f859-4ce8-90da-5d48ac664781:7229522f-26e8-4447-a925-e346ff6bb2c7
+[W 2026-01-20 01:34:31.160 TerminalsExtensionApp] WebSocket ping timeout after 90000 ms.
+[W 2026-01-20 01:34:31.178 TerminalsExtensionApp] WebSocket ping timeout after 90001 ms.
+[W 2026-01-20 01:34:31.218 ServerApp] WebSocket ping timeout after 90001 ms.
+[I 2026-01-20 01:34:36.220 ServerApp] Starting buffering for 6c5cf24a-f859-4ce8-90da-5d48ac664781:7229522f-26e8-4447-a925-e346ff6bb2c7
+[I 2026-01-20 02:34:27.572 ServerApp] Adapting from protocol version 5.3 (kernel 6c5cf24a-f859-4ce8-90da-5d48ac664781) to 5.4 (client).
+[I 2026-01-20 02:34:27.573 ServerApp] Connecting to kernel 6c5cf24a-f859-4ce8-90da-5d48ac664781.
+[I 2026-01-20 02:34:27.573 ServerApp] Restoring connection for 6c5cf24a-f859-4ce8-90da-5d48ac664781:7229522f-26e8-4447-a925-e346ff6bb2c7
+[W 2026-01-20 02:40:31.679 TerminalsExtensionApp] WebSocket ping timeout after 90002 ms.
+[W 2026-01-20 02:40:57.539 TerminalsExtensionApp] WebSocket ping timeout after 119982 ms.
+[W 2026-01-20 02:40:57.574 ServerApp] WebSocket ping timeout after 119993 ms.
+[I 2026-01-20 02:41:02.575 ServerApp] Starting buffering for 6c5cf24a-f859-4ce8-90da-5d48ac664781:7229522f-26e8-4447-a925-e346ff6bb2c7
+[I 2026-01-20 02:56:40.894 ServerApp] Adapting from protocol version 5.3 (kernel 6c5cf24a-f859-4ce8-90da-5d48ac664781) to 5.4 (client).
+[I 2026-01-20 02:56:40.895 ServerApp] Connecting to kernel 6c5cf24a-f859-4ce8-90da-5d48ac664781.
+[I 2026-01-20 02:56:40.895 ServerApp] Restoring connection for 6c5cf24a-f859-4ce8-90da-5d48ac664781:7229522f-26e8-4447-a925-e346ff6bb2c7
+[W 2026-01-20 03:00:52.939 ServerApp] 404 GET /api/contents/.venv/lib/python3.12/site-packages/whisper/audio.py?content=0&hash=0&1768878053482 (c59dbc8dee3745109c9a330e5964135e@127.0.0.1) 1.27ms referer=http://localhost:11002/lab/tree/Speech%2BRecognition%2Bwith%2BPython.ipynb
+[I 2026-01-20 03:00:52.940 ServerApp] Refusing to serve hidden file or directory '/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/whisper/audio.py', via 404 Error
+[E 2026-01-20 03:00:52.940 ServerApp] Uncaught exception GET /api/contents/.venv/lib/python3.12/site-packages/whisper/audio.py?content=0&hash=0&1768878053482 (127.0.0.1)
+    HTTPServerRequest(protocol='http', host='localhost:11002', method='GET', uri='/api/contents/.venv/lib/python3.12/site-packages/whisper/audio.py?content=0&hash=0&1768878053482', version='HTTP/1.1', remote_ip='127.0.0.1')
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 156, in get
+        model = await ensure_async(
+                ^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_core/utils/__init__.py", line 214, in ensure_async
+        result = await obj
+                 ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 928, in get
+        model = await self._file_model(
+                ^^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 829, in _file_model
+        model = self._base_model(path)
+                ^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 237, in _base_model
+        raise web.HTTPError(404, four_o_four)
+    tornado.web.HTTPError: HTTP 404: Not Found (file or directory does not exist: '.venv/lib/python3.12/site-packages/whisper/audio.py')
+    
+    During handling of the above exception, another exception occurred:
+    
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/tornado/web.py", line 1859, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/auth/decorator.py", line 73, in inner
+        return await out
+               ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 182, in get
+        await self._finish_error(
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 114, in _finish_error
+        self.write(message)
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/tornado/web.py", line 974, in write
+        raise RuntimeError("Cannot write() after finish()")
+    RuntimeError: Cannot write() after finish()
+[W 2026-01-20 03:00:52.941 ServerApp] 404 GET /api/contents/.venv/lib/python3.12/site-packages/whisper/transcribe.py?content=0&hash=0&1768878053482 (c59dbc8dee3745109c9a330e5964135e@127.0.0.1) 2.44ms referer=http://localhost:11002/lab/tree/Speech%2BRecognition%2Bwith%2BPython.ipynb
+[I 2026-01-20 03:00:52.941 ServerApp] Refusing to serve hidden file or directory '/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/whisper/transcribe.py', via 404 Error
+[E 2026-01-20 03:00:52.941 ServerApp] Uncaught exception GET /api/contents/.venv/lib/python3.12/site-packages/whisper/transcribe.py?content=0&hash=0&1768878053482 (127.0.0.1)
+    HTTPServerRequest(protocol='http', host='localhost:11002', method='GET', uri='/api/contents/.venv/lib/python3.12/site-packages/whisper/transcribe.py?content=0&hash=0&1768878053482', version='HTTP/1.1', remote_ip='127.0.0.1')
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 156, in get
+        model = await ensure_async(
+                ^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_core/utils/__init__.py", line 214, in ensure_async
+        result = await obj
+                 ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 928, in get
+        model = await self._file_model(
+                ^^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 829, in _file_model
+        model = self._base_model(path)
+                ^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 237, in _base_model
+        raise web.HTTPError(404, four_o_four)
+    tornado.web.HTTPError: HTTP 404: Not Found (file or directory does not exist: '.venv/lib/python3.12/site-packages/whisper/transcribe.py')
+    
+    During handling of the above exception, another exception occurred:
+    
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/tornado/web.py", line 1859, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/auth/decorator.py", line 73, in inner
+        return await out
+               ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 182, in get
+        await self._finish_error(
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 114, in _finish_error
+        self.write(message)
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/tornado/web.py", line 974, in write
+        raise RuntimeError("Cannot write() after finish()")
+    RuntimeError: Cannot write() after finish()
+[W 2026-01-20 03:00:52.942 ServerApp] 404 GET /api/contents/.venv/lib/python3.12/site-packages/whisper/audio.py?content=0&hash=0&1768878053482 (c59dbc8dee3745109c9a330e5964135e@127.0.0.1) 3.40ms referer=http://localhost:11002/lab/tree/Speech%2BRecognition%2Bwith%2BPython.ipynb
+[I 2026-01-20 03:00:52.942 ServerApp] Refusing to serve hidden file or directory '/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/whisper/audio.py', via 404 Error
+[E 2026-01-20 03:00:52.942 ServerApp] Uncaught exception GET /api/contents/.venv/lib/python3.12/site-packages/whisper/audio.py?content=0&hash=0&1768878053482 (127.0.0.1)
+    HTTPServerRequest(protocol='http', host='localhost:11002', method='GET', uri='/api/contents/.venv/lib/python3.12/site-packages/whisper/audio.py?content=0&hash=0&1768878053482', version='HTTP/1.1', remote_ip='127.0.0.1')
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 156, in get
+        model = await ensure_async(
+                ^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_core/utils/__init__.py", line 214, in ensure_async
+        result = await obj
+                 ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 928, in get
+        model = await self._file_model(
+                ^^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 829, in _file_model
+        model = self._base_model(path)
+                ^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 237, in _base_model
+        raise web.HTTPError(404, four_o_four)
+    tornado.web.HTTPError: HTTP 404: Not Found (file or directory does not exist: '.venv/lib/python3.12/site-packages/whisper/audio.py')
+    
+    During handling of the above exception, another exception occurred:
+    
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/tornado/web.py", line 1859, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/auth/decorator.py", line 73, in inner
+        return await out
+               ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 182, in get
+        await self._finish_error(
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 114, in _finish_error
+        self.write(message)
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/tornado/web.py", line 974, in write
+        raise RuntimeError("Cannot write() after finish()")
+    RuntimeError: Cannot write() after finish()
+[I 2026-01-20 03:13:34.315 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-20 03:15:36.182 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-20 03:19:38.293 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[W 2026-01-20 03:19:38.488 ServerApp] /home/aispark/Project/speech_recognition/.~Speech+Recognition+with+Python.ipynb doesn't exist
+[I 2026-01-20 03:20:20.933 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+sh: 1: start: not found
+[W 2026-01-20 03:27:03.340 ServerApp] 400 GET /api/contents/output.mp3?type=file&content=1&hash=1&format=text&contentProviderId=undefined&1768879623912 (127.0.0.1): /home/aispark/Project/speech_recognition/output.mp3 is not UTF-8 encoded
+[W 2026-01-20 03:27:03.340 ServerApp] wrote error: '/home/aispark/Project/speech_recognition/output.mp3 is not UTF-8 encoded'
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/fileio.py", line 562, in _read_file
+        (bcontent.decode("utf8"), "text", bcontent)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+    UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
+    
+    The above exception was the direct cause of the following exception:
+    
+    Traceback (most recent call last):
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/tornado/web.py", line 1859, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/auth/decorator.py", line 73, in inner
+        return await out
+               ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/handlers.py", line 156, in get
+        model = await ensure_async(
+                ^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_core/utils/__init__.py", line 214, in ensure_async
+        result = await obj
+                 ^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 928, in get
+        model = await self._file_model(
+                ^^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/filemanager.py", line 837, in _file_model
+        content, format, bytes_content = await self._read_file(os_path, format, raw=True)  # type: ignore[misc]
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      File "/home/aispark/Project/speech_recognition/.venv/lib/python3.12/site-packages/jupyter_server/services/contents/fileio.py", line 571, in _read_file
+        raise HTTPError(
+    tornado.web.HTTPError: HTTP 400: bad format (/home/aispark/Project/speech_recognition/output.mp3 is not UTF-8 encoded)
+[W 2026-01-20 03:27:03.341 ServerApp] 400 GET /api/contents/output.mp3?type=file&content=1&hash=1&format=text&contentProviderId=undefined&1768879623912 (c59dbc8dee3745109c9a330e5964135e@127.0.0.1) 2.97ms referer=http://localhost:11002/lab/tree/output.mp3
+ffplay version 6.1.1-3ubuntu5+esm6 Copyright (c) 2003-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.3.0-6ubuntu2~24.04)
+  configuration: --prefix=/usr --extra-version=3ubuntu5+esm6 --toolchain=hardened --libdir=/usr/lib/aarch64-linux-gnu --incdir=/usr/include/aarch64-linux-gnu --arch=arm64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+    nan    :  0.000 fd=   0 aq=    0KB vq=    0KB sq=    0B f=0/0   [mp3 @ 0xef52d0000c40] Estimating duration from bitrate, this may be inaccurate
+Input #0, mp3, from 'output.mp3':
+  Duration: 00:00:09.55, start: 0.000000, bitrate: 64 kb/s
+  Stream #0:0: Audio: mp3, 24000 Hz, mono, fltp, 64 kb/s
+SDL_OpenAudio (1 channels, 24000 Hz): ALSA: Couldn't open audio device: Host is down
+No more combinations to try, audio open failed
+Failed to open file 'output.mp3' or configure filtergraph
+
+[I 2026-01-20 03:28:23.339 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[W 2026-01-20 03:28:32.284 ServerApp] delete /output.mp3
+ffplay version 6.1.1-3ubuntu5+esm6 Copyright (c) 2003-2023 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.3.0-6ubuntu2~24.04)
+  configuration: --prefix=/usr --extra-version=3ubuntu5+esm6 --toolchain=hardened --libdir=/usr/lib/aarch64-linux-gnu --incdir=/usr/include/aarch64-linux-gnu --arch=arm64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+  libavutil      58. 29.100 / 58. 29.100
+  libavcodec     60. 31.102 / 60. 31.102
+  libavformat    60. 16.100 / 60. 16.100
+  libavdevice    60.  3.100 / 60.  3.100
+  libavfilter     9. 12.100 /  9. 12.100
+  libswscale      7.  5.100 /  7.  5.100
+  libswresample   4. 12.100 /  4. 12.100
+  libpostproc    57.  3.100 / 57.  3.100
+    nan    :  0.000 fd=   0 aq=    0KB vq=    0KB sq=    0B f=0/0   [mp3 @ 0xf3a758000c40] Estimating duration from bitrate, this may be inaccurate
+Input #0, mp3, from 'output.mp3':
+  Duration: 00:00:09.55, start: 0.000000, bitrate: 64 kb/s
+  Stream #0:0: Audio: mp3, 24000 Hz, mono, fltp, 64 kb/s
+SDL_OpenAudio (1 channels, 24000 Hz): ALSA: Couldn't open audio device: Host is down
+No more combinations to try, audio open failed
+Failed to open file 'output.mp3' or configure filtergraph
+
+sh: 1: cmd.exe: not found
+[I 2026-01-20 03:30:25.183 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-20 03:31:52.586 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-20 03:31:55.689 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-20 03:33:54.567 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-20 03:34:09.912 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-20 03:34:12.620 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-20 03:36:12.309 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-20 03:36:37.058 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-20 03:36:44.189 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
+[I 2026-01-20 03:36:46.379 ServerApp] Saving file at /Speech+Recognition+with+Python.ipynb
